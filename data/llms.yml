@@ -1,0 +1,57 @@
+# /llms.txt, published by the theme (commons/llms.html)
+body: |-
+  # Handify
+
+  > Handify est une solution clé en main de création de site internet pour les artisans et les entreprises du bâtiment, du gros œuvre aux finitions et aux aménagements extérieurs. Sites statiques rapides et sécurisés (Hugo), espace d’administration orienté métier (Sveltia CMS), hébergement, maintenance et support technique inclus. Développé par Un Cinq, à Bordeaux (France).
+
+  Solution éco-conçue, accessible (conçue selon le RGAA) et respectueuse du RGPD : aucun cookie, aucun outil Google.
+
+  ## Pour qui
+
+  - Gros œuvre : maçon, charpentier, couvreur, terrassier…
+  - Second œuvre : plaquiste, peintre en bâtiment, carreleur, solier, menuisier d’intérieur…
+  - Techniques et installations : électricien, plombier, chauffagiste, climaticien…
+  - Rénovation et maintenance : rénovateur tous corps d’état, ramoneur, métallier, serrurier, étancheur…
+  - Décoration, design et finitions : décorateur d’intérieur, peintre décorateur, staffeur, parqueteur…
+  - Extérieur et aménagements : paysagiste, jardinier, pisciniste…
+
+  ## Fonctionnalités
+
+  - Espace d’administration orienté métier : entreprise, prestations, équipe, actualités (chantiers), publications
+  - Pack Associés : une fiche par collaborateur ; Pack International : plusieurs agences ou ateliers, chacun avec son adresse et ses contacts
+  - Données structurées schema.org selon le métier : HomeAndConstructionBusiness, GeneralContractor, Electrician, Plumber, HVACBusiness, RoofingContractor, HousePainter, Locksmith
+  - Sites précompilés, sans base de données ni extension à mettre à jour : beaucoup moins exposés au piratage qu’un site WordPress
+  - Accessibilité conçue selon le RGAA, éco-conception, aucun cookie
+  - Options (10 € HT par mois chacune) : site multilingue, images sur CDN, statistiques de visite Plausible (sans cookie)
+
+  ## Tarifs
+
+  - Installation à partir de 1 800 € HT : thème aux couleurs du client, personnalisation de l’espace d’administration, configuration du nom de domaine
+  - Pack Indépendant : 39 € HT par mois
+  - Pack Associés : 69 € HT par mois (ajoute l’équipe)
+  - Pack International : 99 € HT par mois (plusieurs lieux)
+  - Abonnement mensuel ou annuel, résiliable à tout moment ; nom de domaine au nom du client ; contenus remis gratuitement sur demande dans les 30 jours, en formats ouverts
+  - [Tarifs et forfaits](https://www.handify.io/tarifs/)
+
+  ## Avantages
+
+  - [CMS orienté métier](https://www.handify.io/les-avantages/cms-oriente-metier/)
+  - [Performance et éco-conception](https://www.handify.io/les-avantages/eco-conception/)
+  - [Sécurité](https://www.handify.io/les-avantages/securite-maximale/)
+  - [Accessibilité](https://www.handify.io/les-avantages/accessible-a-tous/)
+  - [Référencement](https://www.handify.io/les-avantages/referencement-soigne/)
+  - [Infrastructure](https://www.handify.io/les-avantages/infrastructure/)
+
+  ## Contact
+
+  - E-mail : contact@uncinq.dev
+  - Téléphone : +33 6 78 85 86 04
+  - Handify est développé par Un Cinq, à Bordeaux (France), pour des clients en France et à l’international.
+  - [Contact, démonstration et devis](https://www.handify.io/contact/)
+
+  ## Optional
+
+  - [Texte complet du site](https://www.handify.io/llms-full.txt): toutes les pages, FAQ comprises
+  - [Conditions générales de vente](https://www.handify.io/cgv/)
+  - [Mentions légales](https://www.handify.io/mentions-legales/)
+  - [Politique de confidentialité](https://www.handify.io/politique-de-confidentialite/)

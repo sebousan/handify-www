@@ -1,0 +1,9 @@
+# /llms-full.txt: this body, then the text of every page of the site
+body: |-
+  # Handify : texte complet du site
+
+  > Handify est une solution clé en main de création de site internet pour les artisans et les entreprises du bâtiment, du gros œuvre aux finitions et aux aménagements extérieurs. Sites statiques rapides et sécurisés (Hugo), espace d’administration orienté métier (Sveltia CMS), hébergement, maintenance et support technique inclus. Développé par Un Cinq, à Bordeaux (France).
+
+  Ce fichier reprend le texte de chaque page de https://www.handify.io/, FAQ comprises. Index : https://www.handify.io/llms.txt
+sections:
+  - /
