@@ -14,8 +14,8 @@ hero:
       text: Découvrir les avantages
 blocks:
   - type: informations
-    column: 4
-    background: false
+    ui:
+      column: 4
     heading:
       surtitle: Conception
       title: Un site Web de grande qualité !
@@ -23,32 +23,33 @@ blocks:
     items:
       - title: Ultra rapide
         text: Un site Web très rapide pour un accès même avec une connexion faible.
-        icon: speedometer2
+        icon: gauge
       - title: Beaucoup plus sûr
-        text: Pas de piratage, pas de spam, pas de virus…
+        text: Beaucoup moins exposé au piratage, au spam et aux virus.
         icon: shield-check
       - title: Responsive
         text: Smartphone, tablet, ordinateur portable ou de bureau…
-        icon: phone
+        icon: smartphone
       - title: Plus visible sur Google
         text: Réferencement naturel optimisé grâce aux bonnes pratiques.
-        icon: search-heart
+        icon: search-check
       - title: Accessible à tous
         text: Rendez votre site Web accessible aux personnes handicapées.
-        icon: universal-access-circle
+        icon: circle-person-arms-spread
       - title: Eco-conçu
         text: Un site Web conçu pour générer qu’une faible émission de carbone.
-        icon: tree
+        icon: tree-deciduous
       - title: Conforme RGPD
         text: Pas de cookie et une approche éthique permettant de s’affranchir des outils Google.
         icon: heart
       - title: Pérenne
         text: Un site Web fait pour durer, intemporel.
-        icon: clock-history
+        icon: rotate-cw-clock
 
   - type: informations
-    background: true
-    column: 2
+    ui:
+      column: 2
+      theme: light
     heading:
       surtitle: Pour qui ?
       title: Pour tous les artisans et professionnels du bâtiment.
@@ -73,16 +74,18 @@ blocks:
         text: Paysagiste, jardinier, pisciniste…
   
   - type: cta
-    background: true
+    ui:
+      theme: light
     heading:
       surtitle: Forfaits et tarifs
       title: "Et un prix adapté à la taille {{< brand_your `of` >}} !"
-    cta:
-      url: /tarifs/
-      text: En savoir plus sur les forfaits et tarifs
+    ctas:
+      - url: /tarifs/
+        text: En savoir plus sur les forfaits et tarifs
 
   - type: editorial
-    direction: rtl
+    ui:
+      direction: rtl
     surtitle: Orienté métier
     title: Les fonctionnalités
     text: "Création du contenu : lieux, personnes (associés, collaborateurs…), expertises métier, actualités…"
@@ -90,9 +93,10 @@ blocks:
       src: https://res.cloudinary.com/uncinq/image/upload/v1758116479/147.Multitasking_wqtjvy.svg
 
   - type: figure
-    background: true
-    grid: medium
-    offset: center
+    ui:
+      grid: medium
+      offset: center
+      theme: light
     heading:
       surtitle: Simplicité d’utilisation
       title: Un espace de gestion de contenu orienté métier
@@ -104,7 +108,8 @@ blocks:
         Page d’accueil de l’espace de gestion de contenu
 
   - type: editorial
-    direction: ltr
+    ui:
+      direction: ltr
     surtitle: Modernité
     title: Les avantages
     text:
@@ -118,14 +123,15 @@ blocks:
       src: https://res.cloudinary.com/uncinq/image/upload/v1758116455/111.Business-plan_vozhtx.svg
   
   - type: cta
-    background: true
+    ui:
+      theme: light
     heading:
       surtitle: Et maintenant ?
       title: Prenez contact avec nous
       text:
         N’hésitez pas à nous contacter pour parler de votre projet ou planifier
         une démonstration de la solution.
-    cta:
-      text: Nous contacter
-      url: /contact/
+    ctas:
+      - text: Nous contacter
+        url: /contact/
 ---

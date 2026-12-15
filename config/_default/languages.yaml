@@ -1,4 +1,4 @@
 fr:
-  languageCode: fr
-  languageName: Français
+  locale: fr
+  label: Français
   title: Handify
