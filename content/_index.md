@@ -129,6 +129,8 @@ blocks:
       src: https://res.cloudinary.com/uncinq/image/upload/v1758116455/111.Business-plan_vozhtx.svg
   
   - type: faq
+    ui:
+      theme: light
     heading:
       surtitle: FAQ
       title: Questions fréquentes sur Handify
@@ -230,7 +232,7 @@ blocks:
 
   - type: cta
     ui:
-      theme: light
+      theme: highlight
     heading:
       surtitle: Et maintenant ?
       title: Prenez contact avec nous
